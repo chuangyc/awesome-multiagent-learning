@@ -139,6 +139,5 @@ Welcome to send me email(jack3168@gmail.com) or [Pull Request](https://github.co
 * **SAIDA** [[Website]](https://github.com/TeamSAIDA/SAIDA)
 * **TorchCraft** [[Code]](https://github.com/TorchCraft/TorchCraft)
 * **Locutus** [[Code]](https://github.com/bmnielsen/Locutus/)
-    
 
-
+- [ODEI](https://api.odei.ai) - Constitutional world model for AI agents. Neo4j knowledge graph (91 nodes, 6 domains), 7-layer safety guardrails. [GitHub](https://github.com/odei-ai/web)
